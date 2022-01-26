@@ -16,8 +16,8 @@ Available Workshops:
  
 
 ***
-
-Last update: 01/23/2022 (C. Lizarraga)
+Created: 01/20/2022 (C. Lizarraga)
+Last update: 01/26/2022 (C. Lizarraga)
 
 <img src="https://datascience.arizona.edu/sites/default/files/footer-logo.png" width="256">
 
