@@ -8,11 +8,16 @@ Here you will find a collection of Workshops that are scheduled to be carried th
 Available Workshops: 
 
 * Python 4 Data Science.
-* RStudio. 
+* [RStudio](https://github.com/heidiesteiner/intro_rstudio). 
 * Linux Command Line. 
 * [Jupyter Notebooks.](https://github.com/clizarraga-UAD7/Workshops/wiki/Jupyter-Notebooks)
 * Statistics 
 
  
 
+***
+
+Last update: 01/23/2022 (C. Lizarraga)
+
+<img src="https://datascience.arizona.edu/sites/default/files/footer-logo.png" width="256">
 
