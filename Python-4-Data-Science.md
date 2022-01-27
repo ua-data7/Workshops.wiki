@@ -3,12 +3,12 @@
 
 <img src="https://devopedia.org/images/article/60/7938.1587985662.jpg" width=512>
 
-(Image Source: Devopedia.org, CC)
+(Image Credit: Devopedia.org, CC)
 
 
 ***
 
-**Available Workshop Resources for Python in Data Analysis and Modeling. **
+**Available Workshop Resources for Python for Data Analysis and Modeling**
 
 * [Jupyter Notebooks](https://github.com/clizarraga-UAD7/Workshops/wiki/Jupyter-Notebooks)
 
