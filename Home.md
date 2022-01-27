@@ -1,9 +1,12 @@
 
 
-## Welcome to the UA DATA 7 Workshops wiki!
+## Welcome to the University of Arizona Data Science Institute Workshops wiki!
 
 <img src="https://github.com/clizarraga-UAD7/LearningResources/blob/main/BSRL%20UofA.png" width=640>
+
 (University of Arizona BSRL Bldg.)
+
+***
 
 The Data Science Initiative of The University of Arizona fosters human capacity building in Data Science topics in the Academic Community.
 
