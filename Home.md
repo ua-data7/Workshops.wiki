@@ -7,10 +7,9 @@ Here you will find a collection of Workshops that are scheduled to be carried th
 
 Available Workshops: 
 
-* Python 4 Data Science.
+* Linux Command Line Interface (CLI)
+* [Python 4 Data Science](https://github.com/ua-data7/Workshops/wiki/Python-4-Data-Science)
 * [RStudio](https://github.com/heidiesteiner/intro_rstudio). 
-* Linux Command Line. 
-* [Jupyter Notebooks.](https://github.com/clizarraga-UAD7/Workshops/wiki/Jupyter-Notebooks)
 * Statistics 
 
 
