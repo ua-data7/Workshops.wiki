@@ -13,11 +13,17 @@ Available Workshops:
 * [Jupyter Notebooks.](https://github.com/clizarraga-UAD7/Workshops/wiki/Jupyter-Notebooks)
 * Statistics 
 
- 
+
+***
+
+**More Learning Resources**
+
+* [Data Science Learning Resources Wiki](https://github.com/ua-data7/LearningResources/wiki)
+* [UA Data Science Institute Events Calendar](https://datascience.arizona.edu/calendar)
 
 ***
 Created: 01/20/2022 (C. Lizarraga)
-Last update: 01/26/2022 (C. Lizarraga)
+Last update: 01/27/2022 (C. Lizarraga)
 
 <img src="https://datascience.arizona.edu/sites/default/files/footer-logo.png" width="256">
 
