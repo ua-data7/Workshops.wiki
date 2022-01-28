@@ -15,9 +15,9 @@ Here you will find a collection of Workshops that are scheduled to be carried th
 Available Workshops: 
 
 * Linux Command Line Interface (CLI)
-* [Python 4 Data Science](https://github.com/ua-data7/Workshops/wiki/Python-4-Data-Science)
-* [RStudio](https://github.com/heidiesteiner/intro_rstudio). 
-* Statistics 
+* [Python 4 Data Science](https://github.com/ua-data7/Workshops/wiki/Python-4-Data-Science) (UA Main Library Data Studio - Room B201, Spring Semester 2022, Tuesdays 12:00-13:30)
+* [Introduction to RStudio](https://github.com/heidiesteiner/intro_rstudio) (UA Spring Semester 2022, Wednesdays 9:00-930AM)
+* Practical Statistics for Life Sciences. (UA Main Library Data Studio - Room B201, Spring Semester 2022, Mondays 13:30-15:00) 
 
 
 ***
