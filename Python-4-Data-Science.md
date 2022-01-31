@@ -11,10 +11,11 @@
 **Available Workshop Resources for Python for Data Analysis and Modeling**
 
 * [Jupyter Notebooks](https://github.com/clizarraga-UAD7/Workshops/wiki/Jupyter-Notebooks)
+* [Pandas for Data Analysis](https://github.com/clizarraga-UAD7/Workshops/wiki/Pandas-for-Data-Analysis)
 
 ***
 
 Created: 01/26/2022 (C. Lizarraga); 
-Last update: 01/27/2022 (C. Lizarraga)
+Last update: 01/30/2022 (C. Lizarraga)
 
 <img src="https://datascience.arizona.edu/sites/default/files/footer-logo.png" width="256">
