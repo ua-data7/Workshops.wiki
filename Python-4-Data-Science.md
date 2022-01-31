@@ -12,6 +12,13 @@
 
 * [Jupyter Notebooks](https://github.com/clizarraga-UAD7/Workshops/wiki/Jupyter-Notebooks)
 * [Pandas for Data Analysis](https://github.com/clizarraga-UAD7/Workshops/wiki/Pandas-for-Data-Analysis)
+* Exploratory Data Analysis with Python
+* Data Visualization with Matplotlib
+* Data Visualization with Seaborn
+* Time Series Analysis
+* Time Series Forecasting 
+* Introduction to Machine Learning with Scikit-Learn
+
 
 ***
 
