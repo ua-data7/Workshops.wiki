@@ -8,13 +8,14 @@
 
 ***
 
+[Python Workshops Schedule & Information](https://github.com/clizarraga-UAD7/Workshops/wiki/Python-Workshops-Information-and-Schedule)
+
 **Available Workshop Resources for Python for Data Analysis and Modeling**
 
 * [Jupyter Notebooks](https://github.com/clizarraga-UAD7/Workshops/wiki/Jupyter-Notebooks)
 * [Pandas for Data Analysis](https://github.com/clizarraga-UAD7/Workshops/wiki/Pandas-for-Data-Analysis)
-* Exploratory Data Analysis with Python
+* [Exploratory Data Analysis with Python](https://github.com/clizarraga-UAD7/Workshops/wiki/Exploratory-Data-Analysis)
 * Data Visualization with Matplotlib
-* Data Visualization with Seaborn
 * Time Series Analysis
 * Time Series Forecasting 
 * Introduction to Machine Learning with Scikit-Learn
