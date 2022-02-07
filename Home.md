@@ -12,9 +12,10 @@ The Data Science Initiative of The University of Arizona fosters human capacity 
 
 Here you will find a collection of Workshops that are scheduled to be carried throughout the academic calendar, so that everyone has the opportunity of participating in these.
 
-Available Workshops: 
+**Available Workshops:** 
 
 * Linux Command Line Interface (CLI)
+* [Introduction to Github](tinyurl.com/UAD7-Github-Intro)
 * [Python 4 Data Science](https://github.com/ua-data7/Workshops/wiki/Python-4-Data-Science) (UA Main Library Data Studio - Room B201, Spring Semester 2022, Tuesdays 12:00-13:30)
 * [Introduction to RStudio](https://github.com/heidiesteiner/intro_rstudio) (UA Spring Semester 2022, Wednesdays 9:00-930AM)
 * Practical Statistics for Life Sciences. (UA Main Library Data Studio - Room B201, Spring Semester 2022, Mondays 13:30-15:00) 
@@ -29,7 +30,7 @@ Available Workshops:
 
 ***
 Created: 01/20/2022 (C. Lizarraga)
-Last update: 01/27/2022 (C. Lizarraga)
+Last update: 02/07/2022 (C. Lizarraga)
 
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
