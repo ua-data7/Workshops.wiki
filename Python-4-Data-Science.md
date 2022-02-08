@@ -23,6 +23,10 @@
 
 ***
 
+[Data Science Learning Resources](https://github.com/ua-data7/LearningResources/wiki)
+
+***
+
 Created: 01/26/2022 (C. Lizarraga); 
 Last update: 01/30/2022 (C. Lizarraga)
 
