@@ -4,7 +4,7 @@
 
 <img src="https://github.com/clizarraga-UAD7/LearningResources/blob/main/BSRL%20UofA.png" width=640>
 
-(University of Arizona BSRL Bldg.)
+(University of Arizona BSRL Bldg. Image by author, CC)
 
 ***
 
