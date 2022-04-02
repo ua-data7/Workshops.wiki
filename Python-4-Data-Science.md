@@ -22,9 +22,12 @@
 * [Pandas for Data Analysis](https://github.com/clizarraga-UAD7/Workshops/wiki/Pandas-for-Data-Analysis)
 * [Exploratory Data Analysis with Python](https://github.com/clizarraga-UAD7/Workshops/wiki/Exploratory-Data-Analysis)
 * [Data Visualization with Python](https://github.com/clizarraga-UAD7/Workshops/wiki/Data-Visualization-with-Python)
-* Time Series Analysis
-* Introduction to Machine Learning with Scikit-Learn
-* Introduction to Xarray for Geospatial Data Analysis.  
+
+**Coming Workshops:**
+* Introduction to Machine Learning with Scikit-Learn.
+* Introduction to Xarray for Geospatial Data Analysis.
+* Introduction to Time Series Analysis & Forecasting.
+* Introduction to Xarray for multidimensional gridded data in Geosciences.
 
 ***
 
